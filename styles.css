@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-container{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to top, #30cfd0 0%, #330867 100%);
+}
+
+.card{
+    border: 1px solid black;
+    height: 500px;
+    width: 500px;
+    border-radius: 15px;
+    color: white;
+    padding-top: 20px;
+}
+
+.card h1{
+    text-align: center;
+
+}
+.card p{
+    padding-left: 10px;
+    margin-top: 20px;
+}
+form{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 10px;
+}
+form button{
+    width: 90%;
+    height: 40px;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 5px;
+    border: none;
+    text-align: start;
+    padding-left: 20px;
+}
+
+#nextbtn{
+    padding: 0 20px;
+    height: 40px;
+    margin-top: 30px;
+    margin-left: 220px;
+    border-radius: 5px;
+    border: none;
+}
+#progressBar {
+    width: 90%;
+    height: 8px;
+    background: rgba(255,255,255,0.3);
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    background: yellow;
+    border-radius: 5px;
+}
