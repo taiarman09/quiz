@@ -33,20 +33,18 @@ let score = 0;
 let timer;
 let timeLeft = 10;
 
-// elements
+
 const questionEl = document.getElementById("question");
 const optionButtons = document.querySelectorAll(".optionBtn");
 const nextBtn = document.getElementById("nextbtn");
 
 const progressBar = document.getElementById("progress");
 
-// timer display
 const timerDisplay = document.createElement("h3");
 timerDisplay.style.textAlign = "center";
 timerDisplay.style.marginTop = "10px";
 questionEl.insertAdjacentElement("afterend", timerDisplay);
 
-// update progress bar function
 function updateProgressBar() {
   let percentage = ((currentQuestion + 1) / questions.length) * 100;
   progressBar.style.width = percentage + "%";
@@ -85,7 +83,6 @@ function loadQuestion() {
   clearInterval(timer);
   startTimer();
 
-  // ❌ REMOVE updateProgressBar from here
 }
 
 function selectOption(index) {
@@ -123,7 +120,6 @@ nextBtn.onclick = () => {
     return;
   }
 
-  // ✅ Progress bar update only after answer select
   updateProgressBar();
 
   if (currentQuestion < questions.length - 1) {
@@ -134,7 +130,6 @@ nextBtn.onclick = () => {
   }
 };
 
-// ✅ Marksheet function
 function showMarksheet() {
   questionEl.textContent = "Quiz Complete! Your Marksheet 📄";
   timerDisplay.textContent = "";
